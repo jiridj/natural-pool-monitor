@@ -1,0 +1,22 @@
+# ESPHome credentials (use secrets.yaml.example as template)
+esphome/secrets.yaml
+
+# Local environment and secrets
+.env
+.env.*
+
+# Python (calibration scripts, analysis)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
